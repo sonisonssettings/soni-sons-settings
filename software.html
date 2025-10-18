@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonisons | Software Engineering</title>
+  <style>
+    /* BRAND KIT */
+    :root {
+      --turquoise: #00c4cc;
+      --orange: #ff7f11;
+      --blue: #0077ff;
+      --black: #0a0a0a;
+      --white: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--white);
+      color: var(--black);
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 3rem;
+      background-color: var(--turquoise);
+      color: var(--white);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: var(--black);
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: var(--black);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--orange);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(135deg, var(--blue) 0%, var(--turquoise) 100%);
+      padding: 80px 20px;
+      text-align: center;
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero h2 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      animation: glow 3s ease-in-out infinite;
+    }
+
+    @keyframes glow {
+      0%, 100% { text-shadow: 0 0 10px var(--orange), 0 0 20px var(--blue); }
+      50% { text-shadow: 0 0 20px var(--turquoise), 0 0 40px var(--orange); }
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 15px auto;
+      color: var(--white);
+    }
+
+    /* FEATURE CARDS */
+    .features {
+        
+      padding: 70px 10%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background-color: var(--white);
+      border: 2px solid var(--turquoise);
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .card h4 {
+      color: var(--blue);
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: var(--black);
+      line-height: 1.6;
+    }
+
+    /* INNOVATION GRID */
+    .innovation {
+      background-color: var(--white);
+      color: var(--white);
+      padding: 80px 10%;
+      text-align: center;
+      position: relative;
+    }
+
+    .innovation h3 {
+      font-size: 2.5rem;
+      color: var(--orange);
+      margin-bottom: 20px;
+    }
+
+    .innovation-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .innovation-box {
+      background: linear-gradient(145deg, var(--turquoise), var(--blue));
+      color: var(--white);
+      border-radius: 15px;
+      padding: 25px;
+      transition: transform 0.3s ease;
+    }
+
+    .innovation-box:hover {
+      transform: scale(1.05);
+    }
+
+    .innovation-box h4 {
+      color: var(--orange);
+      margin-bottom: 10px;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--turquoise);
+      color: var(--black);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    footer .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    footer img {
+      width: 70px;
+      border-radius: 50%;
+    }
+
+    footer a {
+      color: var(--black);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      color: var(--orange);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+ <header class="navbar">
+  <div class="logo">
+    <img src="images/logo.png" alt="SoniSons Logo" class="logo-img">
+    <h1>SoniSons</h1>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="bio.html">Bio</a></li>
+
+      <li class="dropdown">
+        <a href="#portfolio" class="dropbtn">Portfolio ▾</a>
+        <ul class="dropdown-content">
+          <li><a href="graphic.html"> Graphic Design</a></li>
+          <li><a href="devops.html"> DevOps Engineering</a></li>
+          <li><a href="cybersecurity.html"> Cybersecurity</a></li>
+          <li><a href="software.html"> Software Engineering</a></li>
+        </ul>
+      </li>
+
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Software Engineering</h2>
+    <p>Where creativity meets clean code — we craft scalable, secure, and intelligent software for the future.</p>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="card">
+      <h4>Custom Applications</h4>
+      <p>We build robust web and mobile apps tailored to client needs using cutting-edge frameworks and agile methodology.</p>
+    </div>
+    <div class="card">
+      <h4>API Architecture</h4>
+      <p>Our engineers design secure and efficient APIs that allow systems to communicate seamlessly across platforms.</p>
+    </div>
+    <div class="card">
+      <h4>AI & Automation</h4>
+      <p>Integrating machine learning models into modern workflows to boost productivity and predictive performance.</p>
+    </div>
+    <div class="card">
+      <h4>Testing & Quality</h4>
+      <p>Through automated testing and CI/CD pipelines, we ensure every product meets the highest quality standards.</p>
+    </div>
+  </section>
+
+  <!-- INNOVATION -->
+  <section class="innovation">
+    <h3>Innovation in Every Line of Code</h3>
+    <div class="innovation-grid">
+      <div class="innovation-box">
+        <h4>Cloud-Native Apps</h4>
+        <p>Optimized for performance and scalability using AWS, Azure, and GCP.</p>
+      </div>
+      <div class="innovation-box">
+        <h4>Agile & DevOps Synergy</h4>
+        <p>We merge agile principles with automation to accelerate delivery.</p>
+      </div>
+      <div class="innovation-box">
+        <h4>Cybersecurity Integration</h4>
+        <p>Security-first engineering from design to deployment for peace of mind.</p>
+      </div>
+      <div class="innovation-box">
+        <h4>Open Source Power</h4>
+        <p>Leveraging community-driven tools and libraries to reduce cost and speed innovation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div>
+        <img src="logo.png" alt="Sonisons Logo">
+      </div>
+      <div>
+        <p>© 2025 Sonisons Tech | Code. Secure. Innovate.</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Color Shift -->
+  <script>
+    const title = document.querySelector('.hero h2');
+    const colors = ['#ff7f11', '#0077ff', '#00c4cc', '#000000'];
+    let i = 0;
+    setInterval(() => {
+      title.style.color = colors[i];
+      i = (i + 1) % colors.length;
+    }, 800);
+  </script>
+
+</body>
+</html>

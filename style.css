@@ -1,0 +1,347 @@
+/* ========== ROOT THEME COLORS ========== */
+:root {
+    --turquoise: #00CED1;
+    --green: #00C853;
+    --white: #FFFFFF;
+    --orange: #FF6F00;
+    --dark: #0A0A0A;
+}
+
+/* ========== RESET & BASE ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--white);
+    line-height: 1.6;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* HERO SECTION */
+.hero {
+  background: linear-gradient(120deg, #00c853, #009688, #ff6f00);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Bouncing Text */
+#bouncing-text {
+  font-size: 5rem;
+  letter-spacing: 10px;
+  display: inline-block;
+  color: white;
+  text-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+/* Tagline */
+.tagline {
+  font-size: 1.3rem;
+  margin-top: 15px;
+  color: #f5f5f5;
+}
+
+/* Button */
+.explore-btn {
+  margin-top: 25px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background-color: white;
+  color: #009688;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #ff6f00;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Individual letter bounce animation */
+.bounce {
+  display: inline-block;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: linear-gradient(90deg, var(--turquoise), var(--green));
+  color: var(--white);
+}
+
+/* Base nav inside navbar */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  position: relative;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--white);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: var(--orange);
+}
+
+/* Dropdown container */
+.navbar .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #0b0b0b; /* black dropdown */
+  min-width: 230px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+  padding: 0.5rem 0;
+  z-index: 100;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Dropdown items */
+.navbar .dropdown-content li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar .dropdown-content li:last-child {
+  border-bottom: none;
+}
+
+.navbar .dropdown-content li a {
+  display: block;
+  padding: 12px 16px;
+  color: var(--turquoise);
+  font-weight: 500;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar .dropdown-content li a:hover {
+  background: var(--orange);
+  color: black;
+  border-radius: 4px;
+}
+
+/* Show dropdown on hover */
+.navbar .dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Small fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 50px;
+  height: 50px;
+}
+
+
+/* ========== ABOUT SECTION ========== */
+.about-section {
+    padding: 5rem 10%;
+    text-align: center;
+    background-color: #101010;
+}
+
+.about-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--turquoise);
+}
+
+.about-section .highlight {
+    color: var(--orange);
+    font-weight: bold;
+}
+
+.founders {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+}
+
+.founder-card {
+    background-color: #181818;
+    border-left: 5px solid var(--green);
+    border-radius: 10px;
+    padding: 1.5rem;
+    width: 300px;
+    margin: 1rem;
+    box-shadow: 0 0 15px rgba(0, 206, 209, 0.3);
+    transition: transform 0.3s ease-in-out;
+}
+
+.founder-card:hover {
+    transform: translateY(-8px);
+}
+
+/* ========== PORTFOLIO SECTION ========== */
+.portfolio-section {
+    text-align: center;
+    padding: 5rem 10%;
+    background: #0F0F0F;
+}
+
+.portfolio-section h2 {
+    color: var(--green);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.portfolio-buttons {
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2rem;
+}
+
+.btn {
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 30px;
+    color: var(--white);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 1rem;
+}
+
+.design-btn { background: var(--turquoise); }
+.devops-btn { background: var(--green); }
+.security-btn { background: var(--orange); }
+.software-btn { background: #008080; }
+
+.btn:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    background: linear-gradient(180deg, #0B0B0B, #000);
+    padding-top: 3rem;
+    color: var(--white);
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 0 10%;
+    gap: 2rem;
+}
+
+.footer-section h4 {
+    color: var(--turquoise);
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--green);
+    display: inline-block;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin: 0.5rem 0;
+}
+
+.footer-section a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: var(--orange);
+}
+
+.footer-logo {
+    width: 70px;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    font-weight: 700;
+    color: var(--orange);
+}
+
+.socials a {
+    color: var(--green);
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #222;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #aaa;
+}
